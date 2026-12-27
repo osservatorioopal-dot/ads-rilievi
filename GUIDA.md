@@ -84,6 +84,9 @@ differire di pochi decimi, perché in ufficio l'albero campione prende il suo di
 ## 8. Amministratore
 
 - Il tasto 🔑 con il **codice amministratore** apre impostazioni, parametri, utenti, backup.
+- Il codice amministratore è proprio di ADS Rilievi (non è quello di NRL Rilievi) e lo conosce solo il responsabile: nell'app c'è soltanto
+  la sua impronta, da cui non si risale al codice. Per cambiarlo: pagina *Nuovo codice amministratore ADS Rilievi.html* nella cartella
+  `07_APP_CAMPO` della piattaforma, poi la nuova impronta va scritta in `app.js` (`ADMIN_HASH`).
 - **📋 Archivio di progetto**: aree, schede e foto di tutti i rilevatori lette dal foglio. Serve il *token di lettura*
   (lo conserva il responsabile insieme allo script Google; non è scritto nell'app), da incollare in *Impostazioni → Archivio di progetto*.
 - Soglia di cavallettamento, raggio, tolleranza dal punto e raggio dei sub-plot arrivano dal GeoPackage (tabella `parametri`);
@@ -94,7 +97,7 @@ differire di pochi decimi, perché in ufficio l'albero campione prende il suo di
 - **Punti cambiati** (ricollocati, riserve attivate, punti nuovi): in QGIS eseguire `04_SCRIPT/esporta_app.py`, poi caricare
   `07_APP_CAMPO/app/punti_pianificati.geojson` nel repository GitHub dell'app (*Add file → Upload files → Commit changes*).
   I telefoni lo ricevono alla prima apertura con rete.
-- **Nuova versione dell'app**: caricare i file cambiati e aumentare il numero in `sw.js` (`ads-rilievi-v1` → `v2`): i telefoni si aggiornano alla prima apertura con rete.
+- **Nuova versione dell'app**: caricare i file cambiati e aumentare il numero in `sw.js` (oggi `ads-rilievi-v2`: diventa `v3`, e così via): i telefoni si aggiornano alla prima apertura con rete.
 - **Indirizzo del servizio Google**: sta solo in `config.js`.
 
 ## 10. Avvertenze

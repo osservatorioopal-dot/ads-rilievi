@@ -4,7 +4,7 @@
    nessuna cache per le chiamate al servizio Google e per l'elenco dei punti pianificati.
    Le cache di questa app si chiamano "ads-rilievi-…": all'attivazione si eliminano solo quelle,
    perché sullo stesso sito ci sono altre app (NRL Rilievi) con le loro cache. */
-const CACHE = 'ads-rilievi-v1';
+const CACHE = 'ads-rilievi-v2';
 const FILE = [
   './', './index.html', './config.js', './dati.js', './schede.js', './app.js',
   './manifest.webmanifest', './icon-192.png', './icon-512.png'

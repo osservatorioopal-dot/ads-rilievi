@@ -57,8 +57,8 @@ const SYNC_URL_PREDEFINITO = (window.ADS_CONFIG && window.ADS_CONFIG.syncUrl) ||
 /* v1.5 — ruoli. Il codice amministratore (conosciuto solo dal responsabile) promuove un'utenza locale ad amministratore:
    senza codice le utenze create sui telefoni sono "rilevatore" (schede e sincronizzazione, niente impostazioni, coefficienti,
    utenti, backup o cancellazioni). Qui c'è solo l'impronta SHA-256 del codice, non il codice. */
-const ADMIN_SALT = 'nrl-admin-2026';
-const ADMIN_HASH = 'd0b0bbfa37c53fda11257b727c8b4970a620bfc43206169a6124c8739baa4296';
+const ADMIN_SALT = 'ads-admin-2026-12';
+const ADMIN_HASH = 'ea441fc1bb21d8a0e8e0c26ec444ad551e1ee3426ecfac6a0e4b47868dd2b262';
 const isAdmin = () => !!(S.utente && S.utente.ruolo === 'admin');
 
 const CONFIG_PREDEFINITA = {
@@ -1541,7 +1541,7 @@ function vistaImpostazioni() {
       <button class="pericolo" data-a="reset-app">Cancella tutti i dati locali</button>
     </div>
     <input type="file" id="file-backup" accept=".json" hidden>
-    <p class="muted small">ADS Rilievi versione 1.0 (27/12/2026), derivata da NRL Rilievi 1.7: stesse funzioni di sincronizzazione, recupero delle aree da altri telefoni, protezione contro le sovrascritture e archivio di progetto.</p>
+    <p class="muted small">ADS Rilievi versione 1.0.1 (27/12/2026), derivata da NRL Rilievi 1.7: stesse funzioni di sincronizzazione, recupero delle aree da altri telefoni, protezione contro le sovrascritture e archivio di progetto.</p>
   </div></div>`;
 }
 
