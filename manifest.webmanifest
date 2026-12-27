@@ -1,0 +1,17 @@
+{
+  "name": "ADS Rilievi — aree di saggio Fasi 1-2",
+  "short_name": "ADS Rilievi",
+  "description": "Rilievo di campo delle aree di saggio permanenti delle foreste regionali della Basilicata (Fasi 1-2): cavallettamento, altezze, monografia, necromassa, rinnovazione, carote, scansioni LiDAR",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f5f4",
+  "theme_color": "#134e4a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
